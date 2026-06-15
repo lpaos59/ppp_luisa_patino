@@ -1,0 +1,16 @@
+al utilizar el json 
+
+{
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+se llevó POST a través de Thunder, y se recibió el mensaje
+
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+

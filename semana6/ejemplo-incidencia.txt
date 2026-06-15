@@ -1,0 +1,5 @@
+{
+  "tipo": "estado de carretera",
+  "descripcion": "La comunidad del barrio BuenaVista reporta el mal estado de la carretera 
+principal del barrio desde hace 2 meses, dificultando el acceso para automóviles y transeúntes."
+}
